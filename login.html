@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — CircleHub</title><meta name="description" content="Log in to CircleHub, the community platform for neighbours and interest groups.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23ff6b4a'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23fff7ec'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">◎</span><span>CircleHub<small>Find your people</small></span></a>
+<nav class="main" id="mainNav"><a href="feed.html">Feed</a><a href="groups.html">Groups</a><a href="events.html">Events</a><a href="members.html">Members</a><a href="messages.html">Messages</a><a href="about.html">About</a></nav>
+<div class="nav-actions" style="margin-left:auto"><button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+<span id="navAuth" style="display:flex;gap:10px"></span>
+<button class="icon-btn burger" id="burger" type="button" aria-label="Menu">☰</button></div>
+</div></header>
+<main>
+<div class="wrap"><div class="auth-wrap"><div class="auth-side"><img src="images/meetup.jpg" alt="CircleHub members together">
+<div class="overlay"><h2 style="color:#fff">Welcome back, neighbour.</h2><p>Your circles missed you. Pick up the conversation where you left it.</p></div></div>
+<div class="auth-form">
+<span class="eyebrow">Log in</span><h1 style="font-size:2.1rem">Welcome back</h1>
+<form id="loginForm" novalidate>
+<div class="field"><label for="li-email">Email address</label><input id="li-email" type="email" placeholder="you@example.com" autocomplete="email"><div class="error" id="err-li-email"></div></div>
+<div class="field"><label for="li-pass">Password</label><input id="li-pass" type="password" placeholder="Your password" autocomplete="current-password"><div class="error" id="err-li-pass"></div></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px"><label class="check" style="margin:0"><input type="checkbox" checked> Remember me</label><a href="forgot.html" style="color:var(--coral-d);font-weight:800">Forgot password?</a></div>
+<button class="btn" type="submit" style="width:100%">Log in to CircleHub</button></form>
+<p class="form-note">New to CircleHub? <a href="signup.html">Create a free account</a></p></div></div></div></main>
+<footer><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark">◎</span><span>CircleHub</span></a>
+<p style="color:#cbb9e2;max-width:38ch">Neighbourhood circles, interest groups and real-world meetups — 2.4 million members finding their people since 2021.</p>
+<form data-newsletter style="display:flex;gap:8px;max-width:380px"><input type="email" placeholder="Email for the Sunday digest" aria-label="Email for newsletter" style="flex:1"><button class="btn small" type="submit">Join</button></form></div>
+<div><h4>Explore</h4><a href="feed.html">Community feed</a><a href="groups.html">All groups</a><a href="events.html">Upcoming events</a><a href="members.html">Member directory</a></div>
+<div><h4>Your account</h4><a href="dashboard.html">Dashboard</a><a href="messages.html">Messages</a><a href="login.html">Log in</a><a href="signup.html">Create account</a></div>
+<div><h4>Company</h4><a href="about.html">About CircleHub</a><a href="guidelines.html">Community guidelines</a><a href="faq.html">FAQ</a><a href="contact.html">Contact us</a></div>
+</div><div class="foot-bottom"><span>© 2026 CircleHub Community Ltd. Made with neighbours, everywhere.</span><span>Privacy · Terms · Safety centre</span></div></div></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
